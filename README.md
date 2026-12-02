@@ -26,10 +26,10 @@
 | Project | Description |
 |:--|:--|
 | 🧠 [GandhiGPT](https://github.com/prashantjangir-git-hub/GandhiGPT) | A character-level Transformer trained on Gandhi's writings. |
-| 📚 [Human-Activity-Recognition-ML-project-](https://github.com/prashantjangir-git-hub/Human-Activity-Recognition-ML-project-) | Trained classical models on the UCI HAR dataset and tested them on 9 people the models never saw. slides. |
-| 🦾 [EMG VR Walking](https://github.com/prashantjangir-git-hub/emg-vr-walking) | A real-time EMG-controlled walking experience in a Unity game. |
+| 📚 [Human-Activity-Recognition-ML-project-](https://prashantjangir-git-hub.github.io/Human-Activity-Recognition-ML-project-/) | Trained classical models on the UCI HAR dataset and tested them on 9 people the models never saw. slides. |
+| 🦾 [EMG VR Walking](https://prashantjangir-git-hub.github.io/emg-vr-walking/) | A real-time EMG-controlled walking experience in a Unity game. |
 | 👃 [Smell AI](https://github.com/prashantjangir-git-hub/Smell-AI) | Exploring machine learning and electronic noses for smell recognition. |
-| 🖌️ [PaintStroke AI](https://github.com/prashantjangir-git-hub/Paintstroke_AI) | Transform photographs into paintings, one brushstroke at a time. |
+| 🖌️ [PaintStroke AI](https://prashantjangir-git-hub.github.io/Paintstroke_AI/) | Transform photographs into paintings, one brushstroke at a time. |
 
 <p align="center">
   <a href="https://github.com/prashantjangir-git-hub?tab=repositories">
